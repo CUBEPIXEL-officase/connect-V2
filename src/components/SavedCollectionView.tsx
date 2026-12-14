@@ -199,6 +199,7 @@ export function SavedCollectionView({
                       artworkId={post.artworkId}
                       alt={post.title || post.caption}
                       compact
+                      imagePosition={post.imagePosition}
                     />
                   </div>
                   <div className="p-4">

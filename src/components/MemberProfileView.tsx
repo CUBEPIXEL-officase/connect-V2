@@ -188,6 +188,7 @@ export function MemberProfileView({
                       artworkId={post.artworkId}
                       alt={post.title || post.caption}
                       compact
+                      imagePosition={post.imagePosition}
                     />
                   </button>
                 ))}

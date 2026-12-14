@@ -35,11 +35,21 @@ export const CURATORS: CuratorProfile[] = [
 
 export const INITIAL_POSTS: CuratedPost[] = [
   {
+    id: 'umiri-post-2',
+    curatorId: 'umiri',
+    caption: '乃哥的簽名 GET!!!!!\n#涼海璃うみり#徐乃麟',
+    publishedLabel: '剛剛',
+    imageUrl: '/assets/aistudio/PXL_20261214_054418815_143a363f.jpg',
+    squareCrop: true,
+    imagePosition: '50% 34%',
+    initialLikes: 0,
+  },
+  {
     id: 'umiri-post-1',
     curatorId: 'umiri',
     caption:
       '因為META真的太爛了 所以我們做了這個網站（幾乎都是我做的）\n圖文不符的某些東西🤣\n#涼海璃うみり',
-    publishedLabel: '剛剛',
+    publishedLabel: '1 小時前',
     imageUrl: '/assets/aistudio/PXL_20261214_035308095_ec7e4e1e.jpg',
     squareCrop: true,
     initialLikes: 0,

@@ -221,11 +221,13 @@ export function PostMediaDisplay({
   artworkId,
   alt,
   compact = false,
+  imagePosition,
 }: {
   imageUrl?: string;
   artworkId?: EditorialArtworkId;
   alt: string;
   compact?: boolean;
+  imagePosition?: string;
 }) {
   const [imgFailed, setImgFailed] = React.useState(false);
 
@@ -240,6 +242,7 @@ export function PostMediaDisplay({
         alt={alt}
         referrerPolicy="no-referrer"
         onError={() => setImgFailed(true)}
+        style={imagePosition ? { objectPosition: imagePosition } : undefined}
         className="w-full h-full object-cover select-none"
       />
     );

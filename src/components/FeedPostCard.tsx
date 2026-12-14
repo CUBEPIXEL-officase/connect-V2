@@ -96,6 +96,7 @@ export function FeedPostCard({
           imageUrl={post.imageUrl}
           artworkId={post.artworkId}
           alt={post.title || post.caption}
+          imagePosition={post.imagePosition}
         />
 
         {showHeartBurst && (

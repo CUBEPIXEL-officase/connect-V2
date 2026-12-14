@@ -29,6 +29,7 @@ export interface CuratedPost {
   locationLabel?: string;
   imageUrl?: string;
   squareCrop?: boolean;
+  imagePosition?: string;
   artworkId?: EditorialArtworkId;
   initialLikes: number;
 }
