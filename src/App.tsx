@@ -470,8 +470,16 @@ export default function App() {
         )}
 
         {/* Quiet Editorial Footer */}
-        <footer className="mt-12 pt-6 border-t border-[#D4E9FA] text-xs text-[#6E8AA6] flex items-center justify-between gap-2">
+        <footer className="mt-12 pt-6 border-t border-[#D4E9FA] text-xs text-[#6E8AA6] flex flex-col items-start gap-1">
           <span>保持可愛大論壇V0.0.01</span>
+          <a
+            href="https://keepcute-anime.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#1676BF] hover:underline font-mono"
+          >
+            keepcute-anime.vercel.app
+          </a>
         </footer>
       </main>
 
