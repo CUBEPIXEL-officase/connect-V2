@@ -1,0 +1,8 @@
+{
+  "name": "保持可愛大論壇",
+  "description": "天使界隈水色系統精選社群論壇，瀏覽編輯部與駐站天使帶來的日常穿搭、水色房間、喫茶甜品與可愛小物。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
