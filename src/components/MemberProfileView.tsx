@@ -125,8 +125,12 @@ export function MemberProfileView({
             )}
             <div className="text-xs text-[#54708C] flex flex-wrap items-center gap-x-2 gap-y-1 pt-0.5 tabular-nums">
               <span>貼文 {memberPosts.length}</span>
-              <span aria-hidden="true">·</span>
-              <span>{member.mbtiOrTrait}</span>
+              {member.mbtiOrTrait && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <span>{member.mbtiOrTrait}</span>
+                </>
+              )}
             </div>
           </div>
         </div>

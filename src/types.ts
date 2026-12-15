@@ -4,7 +4,7 @@ export type NavTab = 'feed' | 'official' | 'curators' | 'liked';
 
 export type EditorialArtworkId = 'palette-lookbook' | 'sleep-playlist';
 
-export type MemberGroup = 'leader' | 'trainee';
+export type MemberGroup = 'leader' | 'trainee' | 'group';
 
 export interface CuratorProfile {
   id: string;
@@ -13,7 +13,7 @@ export interface CuratorProfile {
   group: MemberGroup;
   role: string;
   bio: string;
-  mbtiOrTrait: string;
+  mbtiOrTrait?: string;
   avatarUrl?: string;
   avatarMotif?: 'wing' | 'soda';
   curatedSince: string;

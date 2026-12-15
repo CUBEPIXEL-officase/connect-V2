@@ -19,6 +19,7 @@ export function CuratorsDirectoryView({
 }) {
   const leaders = curators.filter((m) => m.group === 'leader');
   const trainees = curators.filter((m) => m.group === 'trainee');
+  const groupAccounts = curators.filter((m) => m.group === 'group');
 
   const renderMemberCard = (member: CuratorProfile) => {
     const postCount = posts.filter((p) => p.curatorId === member.id).length;
@@ -56,8 +57,12 @@ export function CuratorsDirectoryView({
         <div className="pt-3 border-t border-[#EDF6FD] flex flex-wrap items-center justify-between gap-3">
           <div className="text-xs text-[#54708C] tabular-nums">
             <span>貼文 {postCount}</span>
-            <span className="mx-1.5" aria-hidden="true">·</span>
-            <span>{member.mbtiOrTrait}</span>
+            {member.mbtiOrTrait && (
+              <>
+                <span className="mx-1.5" aria-hidden="true">·</span>
+                <span>{member.mbtiOrTrait}</span>
+              </>
+            )}
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
@@ -140,6 +145,21 @@ export function CuratorsDirectoryView({
         </div>
         <div className="grid grid-cols-1 gap-4">
           {trainees.map(renderMemberCard)}
+        </div>
+      </div>
+
+      {/* Block 3: 團體帳號 */}
+      <div className="space-y-3.5">
+        <div className="flex items-baseline justify-between px-1">
+          <h2 className="font-display font-bold text-lg text-[#162C42]">
+            團體帳號
+          </h2>
+          <span className="text-xs text-[#54708C] tabular-nums">
+            {groupAccounts.length} 個團體帳號
+          </span>
+        </div>
+        <div className="grid grid-cols-1 gap-4">
+          {groupAccounts.map(renderMemberCard)}
         </div>
       </div>
     </section>

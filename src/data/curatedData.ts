@@ -31,6 +31,16 @@ export const CURATORS: CuratorProfile[] = [
     avatarUrl: '/src/assets/images/avatar_curator_sora_1797223456408.jpg',
     curatedSince: '一期練習生 · 2026',
   },
+  {
+    id: 'sanketsu',
+    name: '酸欠像素偶像居酒屋',
+    handle: 'sanketsu.idol.osi',
+    group: 'group',
+    role: '團體帳號',
+    bio: '',
+    avatarMotif: 'soda',
+    curatedSince: '團體帳號 · 2026',
+  },
 ];
 
 export const INITIAL_POSTS: CuratedPost[] = [
