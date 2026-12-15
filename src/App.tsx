@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Heart, Home, Lock, Users, X } from 'lucide-react';
+import { Heart, Home, Megaphone, Users, X } from 'lucide-react';
 import {
   ANGEL_STORIES,
   CURATORS,
@@ -192,7 +192,7 @@ export default function App() {
 
   const navItems: { id: NavTab; label: string; icon: React.ReactNode }[] = [
     { id: 'feed', label: '精選動態', icon: <Home className="w-5 h-5" /> },
-    { id: 'official', label: '官方資訊', icon: <Lock className="w-5 h-5" /> },
+    { id: 'official', label: '官方資訊', icon: <Megaphone className="w-5 h-5" /> },
     { id: 'curators', label: '成員介紹', icon: <Users className="w-5 h-5" /> },
     { id: 'liked', label: '點心貼文', icon: <Heart className="w-5 h-5" /> },
   ];
@@ -443,6 +443,15 @@ export default function App() {
           </div>
         ) : activeTab === 'official' ? (
           <OfficialInfoView
+            posts={INITIAL_POSTS}
+            curators={CURATORS}
+            likedPostIds={likedPostIds}
+            savedPostIds={savedPostIds}
+            followedMemberIds={followedMemberIds}
+            onToggleLike={handleToggleLike}
+            onToggleSave={handleToggleSave}
+            onOpenDetail={setDetailPostId}
+            onOpenMember={handleOpenMemberProfile}
             onGoToFeed={() => handleSwitchNavTab('feed')}
             onGoToMembers={() => handleSwitchNavTab('curators')}
           />
